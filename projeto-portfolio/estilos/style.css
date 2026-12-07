@@ -234,6 +234,7 @@ footer {
     color: var(--texto-inverso);
     text-align: center;
     padding: 15px;
+    
 }
 
 footer a {
@@ -246,9 +247,101 @@ footer a:hover {
     color: var(--texto-inverso);
 }
 
+
+
+/* RESPONSIVIDADE*/
+
+/* CELULARES */
 @media screen and (max-width: 767px) {
-    .skill-container {
-        grid-template-columns: 1fr;
-        gap: 20px;
+
+    body {
+        overflow: auto;
     }
+
+    main {
+        grid-template-columns: 1fr;
+        margin: 15px;
+    }
+
+    section#ficha {
+        grid-column: 1;
+        position: static;
+        height: fit-content;
+    }
+
+    section#detalhes {
+        grid-column: 1;
+    }
+
+    .skill-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .projeto-container {
+        flex-direction: column-reverse;
+    }
+
+    .projeto-container .projeto-info {
+        max-width: 100%;
+    }
+}
+
+
+/* PC NORMAL - LAYOUT CONVENCIONAL*/
+
+@media screen and (min-width: 768px) and (max-width: 1199px) {
+
+    body {
+        overflow: auto;
+    }
+
+    main {
+        width: calc(100% - 40px);
+        grid-template-columns: 300px minmax(0, 1fr);
+        margin: 20px auto;
+        height: auto;
+    }
+
+    section#ficha {
+        grid-column: 1;
+        position: static;
+        height: fit-content;
+    }
+
+    section#detalhes {
+        grid-column: 2;
+        height: auto;
+        overflow: visible;
+    }
+
+}
+
+
+/* TELAS GRANDES */
+@media screen and (min-width: 1200px) {
+
+    body {
+        overflow: hidden;
+    }
+
+    main {
+        grid-template-columns: 300px minmax(0, 1fr);
+        height: calc(100vh - 80px);
+        margin: 20px;
+    }
+
+    section#ficha {
+        grid-column: 1;
+        position: static;
+        height: fit-content;
+    }
+
+    section#detalhes {
+        grid-column: 2;
+        height: 100%;
+        min-height: 0;
+        overflow-y: auto;
+        padding-right: 5px;
+    }
+
 }
