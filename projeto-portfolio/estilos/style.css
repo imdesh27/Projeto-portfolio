@@ -5,20 +5,41 @@
     padding: 0px;
     box-sizing: border-box;
 }
- :root {
+
+
+:root {
     --fundo-principal: #f5f5f5;
     --texto: #222222;
     --texto-inverso: #ffffff;
     --destaque: #6d00c5;
     --fundo-card: #ffffff;
     --azul-barra: #2196f3;
- }
+    --destaque-inverso: #eeeeee;
+    --cor-porcentagem: #0074d9;
+    --cor-progresso: #60b5ed;
+    --fundo-barra: #eeeeee;
+}
+
+body.escuro {
+    --fundo-principal: #1f1b1b;
+    --texto: #e5e5e5;
+    --texto-inverso: #333333;
+    --destaque: #ff0000;
+    --destaque-inverso: #151414;
+    --fundo-card: #0b0a0a;
+    --azul-barra: #ff0000;
+    --cor-porcentagem: #ff0000;
+    --cor-progresso: #ff0000;
+    --fundo-barra: #333333;
+}
+
 
  body {
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     line-height: 1.5em;
     background-color: var(--fundo-principal);
     color: var(--texto);
+    transition: background-color 0.5s, color 0.5s;
  }
  
  header {
@@ -156,7 +177,7 @@ article#video .video-container {
 
 .skill-container .porcent {
     font-weight: bold;
-    color: #0074d9;
+    color: var(--cor-porcentagem);
 }
 
 .skill-container .barra {
@@ -169,7 +190,7 @@ article#video .video-container {
 
 .skill-container .progresso {
     height: 100%;
-    background-color: #60b5ed;
+    background-color: var(--cor-progresso);
     border-radius: 5px;
 }
 
