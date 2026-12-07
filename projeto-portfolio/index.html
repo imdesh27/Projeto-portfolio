@@ -1,158 +1,462 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portfólio</title>
+
+    <!-- ÍCONES E ESTILOS -->
     <script src="https://kit.fontawesome.com/ded73610d7.js" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="estilos/style.css">
     <link rel="shortcut icon" href="favicon.svg" type="image/svg">
-    <title>Portfólio</title>
 </head>
+
 <body>
+
+    <!-- ==================== CABEÇALHO ==================== -->
     <header>
         <nav id="menu">
             <ul>
-                <li><a href="#"><i class="fa-solid fa-house-chimney"></i></a></li>
-                <li><a href="#"><i class="fa-solid fa-brain"></i></a></li>
-                <li><a href="#"><i class="fa-solid fa-graduation-cap"></i></a></li>
-                <li><a href="#"><i class="fa-solid fa-diagram-project"></i></a></li>
-                <li><a href="#"><i class="fa-solid fa-moon"></i>  </a></li>
+                <li>
+                    <a href="#ficha" aria-label="Início">
+                        <i class="fa-solid fa-house-chimney"></i>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#skills" aria-label="Habilidades">
+                        <i class="fa-solid fa-brain"></i>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#formacao" aria-label="Formação">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#projetos" aria-label="Projetos">
+                        <i class="fa-solid fa-diagram-project"></i>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#" aria-label="Alternar tema">
+                        <i class="fa-solid fa-moon"></i>
+                    </a>
+                </li>
             </ul>
-
         </nav>
-
     </header>
 
+
+    <!-- ==================== CONTEÚDO PRINCIPAL ==================== -->
     <main>
+
+        <!-- ==================== FICHA PESSOAL ==================== -->
         <section id="ficha">
-            <img src="imagens/mão.jpg" alt="" class="foto">
+
+            <img
+                src="imagens/mão.jpg"
+                alt="Foto de perfil"
+                class="foto"
+            >
+
             <h1>Gustavo Ferreira</h1>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollitia tempora accusamus, sit minima minus officia repudiandae esse odit rem id doloribus vitae, laudantium alias quod eius nobis, eos nulla consectetur. Lorem ipsum dolor sit amet consectetur adipisicing elit. Ut quas, accusamus itaque ipsa quae obcaecati accusantium impedit ullam harum provident officiis est nobis velit maiores, recusandae ducimus saepe. Ullam, corporis. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nobis, fugiat iste magni cumque placeat reprehenderit exercitationem esse, earum beatae harum natus itaque consequuntur animi assumenda accusantium temporibus maiores iusto dignissimos!</p>
-            <div>
-                <a href="https://www.instagram.com/im_desh2/" target="_blank" rel="nofollow"><i class="fa-brands fa-instagram"></i></a>
-                <a href="https://www.youtube.com/@ON_DESH" target="_blank" rel="nofollow"><i class="fa-brands fa-youtube"></i></a>
-                <a href="https://github.com/imdesh27" target="_blank" rel="nofollow"><i class="fa-brands fa-github"></i></a>
-                <a href="https://www.linkedin.com/feed/" target="_blank" rel="nofollow"><i class="fa-brands fa-linkedin"></i></a>
-                <a href="https://www.cursoemvideo.com/" target="_blank" rel="nofollow"><i class="fa-solid fa-globe"></i></a>
+
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Mollitia tempora accusamus, sit minima minus officia
+                repudiandae esse odit rem id doloribus vitae, laudantium
+                alias quod eius nobis, eos nulla consectetur.
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Ut quas, accusamus itaque ipsa quae obcaecati accusantium
+                impedit ullam harum provident officiis est nobis velit
+                maiores, recusandae ducimus saepe. Ullam, corporis.
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Nobis, fugiat iste magni cumque placeat reprehenderit
+                exercitationem esse, earum beatae harum natus itaque
+                consequuntur animi assumenda accusantium temporibus
+                maiores iusto dignissimos!
+            </p>
+
+            <!-- REDES SOCIAIS -->
+            <div id="social">
+
+                <a href="https://www.instagram.com/im_desh2/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="https://www.youtube.com/@ON_DESH"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="YouTube">
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+
+                <a href="https://github.com/imdesh27"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="GitHub">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/feed/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+
+                <a href="https://www.cursoemvideo.com/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="Curso em Vídeo">
+                    <i class="fa-solid fa-globe"></i>
+                </a>
+
             </div>
-
         </section>
-        <section id="detalhes">
-            <article id="video">
-                <h2><i class="fa-solid fa-handshake"></i> Deixe-me apresentar</h2>
-                <div id="video-container">
-                <iframe width="560" height="315" src="https://www.youtube.com/embed/gNrxvY2UUGg?si=5YCaCMMrN3Mprel_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
+
+        <!-- ==================== DETALHES ==================== -->
+        <section id="detalhes">
+
+            <!-- ==================== APRESENTAÇÃO ==================== -->
+            <article id="video">
+
+                <h2>
+                    <i class="fa-solid fa-handshake"></i>
+                    Deixe-me apresentar
+                </h2>
+
+                <div class="video-container">
+                    <iframe
+                        width="560"
+                        height="315"
+                        src="https://www.youtube.com/embed/gNrxvY2UUGg?si=5YCaCMMrN3Mprel_"
+                        title="Vídeo de apresentação"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    </iframe>
                 </div>
 
             </article>
-            
-<article id="skills">
-    <h2><i class="fa-solid fa-brain"></i> Minhas skills</h2>
 
-    <div class="skill-container">
 
-        <div class="item">
-            <div class="info">
-                <span class="nome"> <i class="fa-brands fa-html5"></i> HTML5</span>
-                <span class="porcent">90%</span>
-            </div>
-            <div class="barra">
-                <div class="progresso" style="width: 90%;"></div>
-            </div>
-        </div>
+            <!-- ==================== HABILIDADES ==================== -->
+            <article id="skills">
 
-        <div class="item">
-            <div class="info">
-                <span class="nome"> <i class="fa-brands fa-css"></i> CSS3</span>
-                <span class="porcent">80%</span>
-            </div>
-            <div class="barra">
-                <div class="progresso" style="width: 80%;"></div>
-            </div>
-        </div>
+                <h2>
+                    <i class="fa-solid fa-brain"></i>
+                    Minhas skills
+                </h2>
 
-        <div class="item">
-            <div class="info">
-                <span class="nome"><i class="fa-brands fa-js"></i> JavaScript</span>
-                <span class="porcent">27%</span>
-            </div>
-            <div class="barra">
-                <div class="progresso" style="width: 27%;"></div>
-            </div>
-        </div>
-        <div class="item">
-            <div class="info">
-                <span class="nome"> <i class="fa-solid fa-message"></i> Comunicação</span>
-                <span class="porcent">92%</span>
-            </div>
-            <div class="barra">
-                <div class="progresso" style="width: 92%;"></div>
-            </div>
-        </div>
+                <div class="skill-container">
 
-        <div class="item">
-            <div class="info">
-                <span class="nome"><i class="fa-solid fa-users"></i> Trabalho em equipe</span>
-                <span class="porcent">90%</span>
-            </div>
-            <div class="barra">
-                <div class="progresso" style="width: 90%;"></div>
-            </div>
-        </div>
+                    <!-- HTML5 -->
+                    <div class="item">
+                        <div class="info">
+                            <span class="nome">
+                                <i class="fa-brands fa-html5"></i>
+                                HTML5
+                            </span>
+                            <span class="porcent">90%</span>
+                        </div>
 
-        <div class="item">
-            <div class="info">
-                <span class="nome"> <i class="fa-solid fa-puzzle-piece"></i> Adaptabilidade</span>
-                <span class="porcent">85%</span>
-            </div>
-            <div class="barra">
-                <div class="progresso" style="width: 85%;"></div>
-            </div>
-        </div>
+                        <div class="barra">
+                            <div class="progresso" style="width: 90%;"></div>
+                        </div>
+                    </div>
 
-        <div class="item">
-            <div class="info">
-                <span class="nome"><i class="fa-solid fa-crown"></i> Liderança</span>
-                <span class="porcent">80%</span>
-            </div>
-            <div class="barra">
-                <div class="progresso" style="width: 80%;"></div>
-            </div>
-        </div>
+                    <!-- CSS3 -->
+                    <div class="item">
+                        <div class="info">
+                            <span class="nome">
+                                <i class="fa-brands fa-css"></i>
+                                CSS3
+                            </span>
+                            <span class="porcent">80%</span>
+                        </div>
 
-    </div>
-</article>
+                        <div class="barra">
+                            <div class="progresso" style="width: 80%;"></div>
+                        </div>
+                    </div>
 
-            <article id="formacao">
-                
-                <h2><i class="fa-solid fa-graduation-cap"></i>Formação</h2>
+                    <!-- JAVASCRIPT -->
+                    <div class="item">
+                        <div class="info">
+                            <span class="nome">
+                                <i class="fa-brands fa-js"></i>
+                                JavaScript
+                            </span>
+                            <span class="porcent">27%</span>
+                        </div>
 
-                <div id="formacao-container">
-                    <div class="curso">
-                        <p class="periodo">2013 - 2026</p>
-                        <h3 class="instituicao">Maria Apparecida Mendes Silva Lacerda</h3>
-                        <h4
-                        >Técnico em Vendas</h4>
-                        <p>2025-2026</p>
+                        <div class="barra">
+                            <div class="progresso" style="width: 27%;"></div>
+                        </div>
+                    </div>
+
+                    <!-- COMUNICAÇÃO -->
+                    <div class="item">
+                        <div class="info">
+                            <span class="nome">
+                                <i class="fa-solid fa-message"></i>
+                                Comunicação
+                            </span>
+                            <span class="porcent">92%</span>
+                        </div>
+
+                        <div class="barra">
+                            <div class="progresso" style="width: 92%;"></div>
+                        </div>
+                    </div>
+
+                    <!-- TRABALHO EM EQUIPE -->
+                    <div class="item">
+                        <div class="info">
+                            <span class="nome">
+                                <i class="fa-solid fa-users"></i>
+                                Trabalho em equipe
+                            </span>
+                            <span class="porcent">90%</span>
+                        </div>
+
+                        <div class="barra">
+                            <div class="progresso" style="width: 90%;"></div>
+                        </div>
+                    </div>
+
+                    <!-- ADAPTABILIDADE -->
+                    <div class="item">
+                        <div class="info">
+                            <span class="nome">
+                                <i class="fa-solid fa-puzzle-piece"></i>
+                                Adaptabilidade
+                            </span>
+                            <span class="porcent">85%</span>
+                        </div>
+
+                        <div class="barra">
+                            <div class="progresso" style="width: 85%;"></div>
+                        </div>
+                    </div>
+
+                    <!-- LIDERANÇA -->
+                    <div class="item">
+                        <div class="info">
+                            <span class="nome">
+                                <i class="fa-solid fa-crown"></i>
+                                Liderança
+                            </span>
+                            <span class="porcent">80%</span>
+                        </div>
+
+                        <div class="barra">
+                            <div class="progresso" style="width: 80%;"></div>
+                        </div>
                     </div>
 
                 </div>
-
             </article>
-            <article id="projetos">
-                <h2><i class="fa-solid fa-folder-open"></i> Projetos que desenvolvi</h2>
 
+
+            <!-- ==================== FORMAÇÃO ==================== -->
+            <article id="formacao">
+
+                <h2>
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    Formação
+                </h2>
+
+                <div class="formacao-container">
+
+                    <div class="curso">
+                        <p class="periodo">2013 - 2026</p>
+
+                        <h3 class="instituicao">
+                            Maria Apparecida Mendes Silva Lacerda
+                        </h3>
+
+                        <h4>Técnico em Vendas</h4>
+
+                        <p>2025 - 2026</p>
+                    </div>
+
+                </div>
+            </article>
+
+
+            <!-- ==================== PROJETOS ==================== -->
+            <article id="projetos">
+
+                <h2>
+                    <i class="fa-solid fa-folder-open"></i>
+                    Projetos
+                </h2>
+
+                <div class="projeto-container">
+
+                    <!-- PROJETO 01: VÍDEOS -->
+                    <div class="projeto">
+
+                        <img
+                            src="imagens/projeto-01-videos.jpg"
+                            alt="Imagem do Projeto de Vídeos"
+                            class="foto"
+                        >
+
+                        <div class="projeto-info">
+
+                            <p class="periodo">2022</p>
+
+                            <h3 class="titulo">
+                                Projeto de Vídeos
+                            </h3>
+
+                            <p>
+                                Construído para treinar a inserção
+                                de vídeos em nosso site.
+                            </p>
+
+                            <details class="descricao">
+                                <summary>Saiba mais...</summary>
+
+                                <p>
+                                    Lorem ipsum dolor sit amet consectetur
+                                    adipisicing elit. Necessitatibus et
+                                    odit aliquid fugiat iure aliquam
+                                    exercitationem dolorem velit suscipit
+                                    reprehenderit? Velit magnam modi
+                                    itaque incidunt possimus aliquid
+                                    voluptate quisquam repudiandae.
+                                    Lorem ipsum dolor sit amet consectetur
+                                    adipisicing elit. Dolores placeat
+                                    excepturi nobis sint obcaecati.
+                                    Velit omnis, non modi eveniet voluptas
+                                    odit amet aliquam tempora, placeat
+                                    quo at maxime ea est!
+                                </p>
+                            </details>
+
+                        </div>
+                    </div>
+
+
+                    <!-- PROJETO 02: CORDEL -->
+                    <div class="projeto">
+
+                        <img
+                            src="imagens/projeto-02-cordel.jpg"
+                            alt="Imagem do Projeto Cordel"
+                            class="foto"
+                        >
+
+                        <div class="projeto-info">
+
+                            <p class="periodo">2023</p>
+
+                            <h3 class="titulo">
+                                Projeto Cordel
+                            </h3>
+
+                            <p>
+                                Projeto construído para treinar
+                                o efeito parallax em imagens.
+                            </p>
+
+                            <details class="descricao">
+                                <summary>Saiba mais...</summary>
+
+                                <p>
+                                    Lorem ipsum dolor sit amet consectetur
+                                    adipisicing elit. Necessitatibus et
+                                    odit aliquid fugiat iure aliquam
+                                    exercitationem dolorem velit suscipit
+                                    reprehenderit? Velit magnam modi
+                                    itaque incidunt possimus aliquid
+                                    voluptate quisquam repudiandae.
+                                    Lorem ipsum dolor sit amet consectetur
+                                    adipisicing elit. Dolores placeat
+                                    excepturi nobis sint obcaecati.
+                                    Velit omnis, non modi eveniet voluptas
+                                    odit amet aliquam tempora, placeat
+                                    quo at maxime ea est!
+                                </p>
+                            </details>
+
+                        </div>
+                    </div>
+
+                    <div class="projeto">
+
+                        <img
+                            src="imagens/projeto-02-cordel.jpg"
+                            alt="Imagem do Projeto Cordel"
+                            class="foto"
+                        >
+
+                        <div class="projeto-info">
+
+                            <p class="periodo">2023</p>
+
+                            <h3 class="titulo">
+                                Projeto Cordel
+                            </h3>
+
+                            <p>
+                                Projeto construído para treinar
+                                o efeito parallax em imagens.
+                            </p>
+
+                            <details class="descricao">
+                                <summary>Saiba mais...</summary>
+
+                                <p>
+                                    Lorem ipsum dolor sit amet consectetur
+                                    adipisicing elit. Necessitatibus et
+                                    odit aliquid fugiat iure aliquam
+                                    exercitationem dolorem velit suscipit
+                                    reprehenderit? Velit magnam modi
+                                    itaque incidunt possimus aliquid
+                                    voluptate quisquam repudiandae.
+                                    Lorem ipsum dolor sit amet consectetur
+                                    adipisicing elit. Dolores placeat
+                                    excepturi nobis sint obcaecati.
+                                    Velit omnis, non modi eveniet voluptas
+                                    odit amet aliquam tempora, placeat
+                                    quo at maxime ea est!
+                                </p>
+                            </details>
+
+                        </div>
+                    </div>
+
+                    1
+
+                </div>
             </article>
 
         </section>
- 
     </main>
 
-    <footer>
 
+    <!-- ==================== RODAPÉ ==================== -->
+    <footer>
     </footer>
+
+
+    <!-- ==================== JAVASCRIPT ==================== -->
     <script src="scripts/script.js"></script>
-    
+
 </body>
 </html>
